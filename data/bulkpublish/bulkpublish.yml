@@ -1,0 +1,10 @@
+name: "BulkPublish"
+description: "BulkPublish lets a startup schedule and publish its social posts to 15 networks from one calendar and track the results, with a free plan for 3 channels."
+source_url: "https://www.bulkpublish.com/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bulkpublish.com.ico"
+markdown: "## Pricing\n\nFreemium. Free plan with 3 channels; Pro $13.99 a month and Business $39.99 a month.\n\n## Links\n\n- Website: <https://www.bulkpublish.com/>\n- AI Toolkit (MCP server and agent skills): <https://github.com/bulkpublish/bulkpublish-ai-toolkit>\n"
+updated_at: "2026-12-11 11:00"
