@@ -1,0 +1,10 @@
+name: "Adspy"
+description: "Ad research in your AI assistant: Adspy is an MCP server that lets Claude, ChatGPT, Claude Code or Codex search brands' public Meta and Google ads and read their organic TikTok, YouTube and Instagram posts, with counts and dates."
+source_url: "https://www.adspy.sh/"
+category: "Growth & Marketing"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/adspy.sh.ico"
+markdown: "## Details\n\nAdspy is a hosted MCP server for ad research. A marketer asks their AI assistant what a competitor runs: it searches public Meta and Google ads (and TikTok and Pinterest ads in the regions listed at adspy.sh/llms.txt), reads each creative's analysis where available, and reads brands' organic TikTok, YouTube and Instagram posts. Answers carry counts and dates; it does not show competitor spend, conversions or ROAS.\n\n- Runs on: Claude, ChatGPT, Claude Code, Codex and other MCP clients\n- Pricing: from $19 a month, 3-day trial with a card; no free plan\n\n## Links\n\n- Website: <https://www.adspy.sh/>\n- Pricing: <https://www.adspy.sh/pricing>\n"
+updated_at: "2026-12-13 19:26"
