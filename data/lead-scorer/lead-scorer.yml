@@ -1,0 +1,11 @@
+name: "Lead Scorer"
+description: "CRM and outreach workspace for founders who sell B2B themselves. It finds and scores prospects against the criteria for each offer, drafts LinkedIn and email messages for approval, and works from Claude, ChatGPT or Codex over MCP."
+source_url: "https://lead-scorer.com/"
+category: "Sales & CRM"
+tags:
+  - "ai-powered"
+  - "free-plan"
+  - "freemium"
+icon_url: "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/assets/logo.png"
+markdown: "## Pricing\n\nFreemium. The CRM and MCP access are free; Pro is €99 per month with 1,000 credits for enrichment and scoring. One-time credit packs start at €49.\n\n## Links\n\n- Website: <https://lead-scorer.com/>\n- Pricing: <https://lead-scorer.com/#pricing>\n- MCP connection guide: <https://lead-scorer.com/docs/mcp>\n- Agent plugin: <https://lead-scorer.com/plugin>\n"
+updated_at: "2026-12-14 09:40"
