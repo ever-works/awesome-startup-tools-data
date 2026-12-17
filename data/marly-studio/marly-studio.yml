@@ -1,0 +1,10 @@
+name: "Marly Studio"
+description: "Turns long Twitch, Kick, and TikTok VODs or uploaded MP4/MKV/MOV recordings into captioned 1080x1920 vertical Shorts at source frame rate up to 60fps, with a plain-language reason for every suggested clip. Free 4 source hours per week with no signup (small watermark on free exports; paid plans remove it)."
+source_url: "https://marly.studio/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://marly.studio/favicon.ico"
+markdown: "## Pricing\n\nFreemium. Guest jobs are free with no signup up to 4 source hours per week; free exports carry a small watermark. Paid plans remove the watermark and increase weekly source hours.\n\n## Links\n\n- Website: <https://marly.studio/>\n- Sample Clips: <https://marly.studio/sample>\n"
+updated_at: "2026-12-17 13:45"
