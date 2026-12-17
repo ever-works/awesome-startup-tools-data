@@ -1,0 +1,11 @@
+name: "Magic Hour"
+description: "Browser-based AI video, image, and audio creation and editing platform for startup teams and creators, covering image-to-video, lip sync, AI image editing, and ad/product clips, plus a REST API and SDKs for developers."
+source_url: "https://magichour.ai/"
+category: "Growth & Marketing"
+tags:
+  - "ai-powered"
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/magichour.ai.ico"
+markdown: "## Pricing\n\nFreemium. Free tier available without a credit card; Creator plans start at $19/month ($12/month billed yearly at $144/year), Pro at $39/month ($25/month billed yearly), and Business at $99/month ($66/month billed yearly).\n\n## Links\n\n- Website: <https://magichour.ai/>\n- Image-to-Video: <https://magichour.ai/products/image-to-video>\n- API Docs: <https://docs.magichour.ai/>\n- Pricing: <https://magichour.ai/pricing>\n"
+updated_at: "2026-12-17 04:37"
