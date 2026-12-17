@@ -1,0 +1,10 @@
+name: "AnyShare"
+description: "Turns a file, a folder or a .zip into a public link: HTML and zipped sites run as websites, and PDFs, Markdown, video and React components get a viewer of their own. Sharing needs no account, and AI agents can publish through its HTTP API or hosted MCP server."
+source_url: "https://anyshare.ai/"
+category: "Building & Prototyping"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/anyshare.ai.ico"
+markdown: "## Pricing\n\nFreemium. Sharing is free with no account, up to 50 MB and 1,000 files per upload; such links last 1 hour, or 30 days once kept in a free account. Pro, at $9 a month or $90 a year, adds links that don't expire, uploads up to 500 MB and 10 GB of storage, then $0.10 per GB a month.\n\n## Links\n\n- Website: <https://anyshare.ai/>\n- Docs: <https://anyshare.ai/docs>\n"
+updated_at: "2026-12-17 08:15"
