@@ -1,0 +1,10 @@
+name: "SitePatent"
+description: "Discovery site where makers submit startups, tools and online products, screened and sorted by category and tech stack."
+source_url: "https://sitepatent.com/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/sitepatent.com.ico"
+markdown: "## Pricing\n\nFreemium. A free listing is marked Unverified, waits at least 30 days before it is published and requires a SitePatent badge on your homepage. Paid one-time listings from $21 publish at once without the badge; higher plans ($39 and $99) add homepage and category placement, and a featured homepage spot costs $30 a month.\n\n## Links\n\n- Website: <https://sitepatent.com/>\n- Pricing: <https://sitepatent.com/pricing>\n"
+updated_at: "2026-12-20 06:40"
