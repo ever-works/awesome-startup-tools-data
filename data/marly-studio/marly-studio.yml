@@ -1,0 +1,11 @@
+name: "Marly Studio"
+description: "AI shorts clipper: upload a long video or stream recording (MP4, M4V, MOV, MKV or WebM) or import a public Twitch, Kick or TikTok VOD link, review AI-picked vertical 9:16 clips with burned-in captions, up to 60fps, and the reason each was picked, then download them as MP4s. Free without sign-up for 3 jobs a week; paid plans from $9/mo remove the watermark."
+source_url: "https://marly.studio/"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://marly.studio/favicon.ico"
+markdown: "## Pricing\n\nFreemium. Guests use it without an account for 3 jobs a week, one at a time, up to 1 hour per source. The free plan with Google sign-in gives 3 hours of source media a week (10 jobs). Plus is $9/mo (8 hours a week), Pro $19/mo (18 hours) and Studio $49/mo (50 hours). Free exports carry a watermark; paid plans remove it.\n\n## Links\n\n- Website: <https://marly.studio/>\n- Pricing: <https://marly.studio/pricing>\n- Sample clips: <https://marly.studio/sample>\n- MCP endpoint for agents: `https://marly.studio/api/mcp`\n"
+updated_at: "2026-12-17 13:45"
