@@ -1,0 +1,10 @@
+name: "FirstSales"
+description: "AI SDR for cold email that finds leads, verifies addresses, writes a personal email per prospect and follows up. Plans from $29 a month."
+source_url: "https://firstsales.io/"
+category: "Sales & CRM"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/firstsales.io.ico"
+markdown: "## Overview\n\nFirstSales is an AI SDR for cold email. AI agents find leads, verify every address, draft a personal email for each prospect and send it; drafts can be reviewed first. They follow up until someone replies. Each plan includes unlimited mailboxes, unlimited team members, a 21-day warm-up and a health grade for every mailbox. Developers can use the REST API, a CLI on npm and a read-only MCP server. Signals turns people who comment on or like LinkedIn posts about chosen topics into leads.\n\n## Pricing\n\nPaid, in credits per action. Starter is $29 a month (4,000 credits), Growth $79 (12,000), Pro $149 (30,000) and Business $499 (175,000); Enterprise is quoted. Yearly plans cost about 20% less, and a 3-day trial costs $1.\n\n## Links\n\n- Website: <https://firstsales.io/>\n- Developer docs: <https://developer.firstsales.io/>\n"
+updated_at: "2026-12-21 10:05"
