@@ -1,0 +1,10 @@
+name: "Appbooks"
+description: "Browser bookkeeping tool for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Files stay on the device."
+source_url: "https://oktaspot.com/appbooks/"
+category: "Banking & Finance"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://oktaspot.com/favicon.ico"
+markdown: "## Pricing\n\nFreemium. Building a book for one period at a time is free, including the CSV, Xero and QuickBooks downloads. The separate Year-End Pack shows its worksheet for free; its CSV and PDF exports cost $19 one-time.\n\n## Links\n\n- Website: <https://oktaspot.com/appbooks/>\n- Guides: <https://oktaspot.com/appbooks/guides/>\n"
+updated_at: "2026-12-21 10:40"
