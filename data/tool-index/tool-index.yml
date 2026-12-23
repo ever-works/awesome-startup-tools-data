@@ -1,0 +1,9 @@
+name: "Tool Index"
+description: "Directory of AI tools, SaaS and developer software where makers can submit their product."
+source_url: "https://toolindex.net/"
+category: "Launch Platforms"
+tags:
+  - "launch-platform"
+icon_url: "https://icons.duckduckgo.com/ip3/toolindex.net.ico"
+markdown: "## Pricing\n\nFree listings wait about four weeks and need a link back to Tool Index on the maker's site. Paid listings start at $19.99 one time and need no link back; featured listings start at $29.99.\n\n## Links\n\n- Website: <https://toolindex.net/>\n- Submit a tool: <https://toolindex.net/submit>\n"
+updated_at: "2026-12-23 08:51"
