@@ -1,6 +1,6 @@
 ## Pricing
 
-Free listings are reviewed by hand and listed in about 30 days, with a followed (dofollow) link and no account needed. An optional $9 fast-track lists a tool within 24 hours.
+Free. Submissions are reviewed by hand and listed within a few days, with a followed link and no account needed. A fast-track lists a tool within 24 hours for $9 or a repost on social media, and its link is marked as sponsored.
 
 ## Links
 
