@@ -1,0 +1,11 @@
+name: "QuestionPunk"
+description: "Survey and interview tool for testing ideas, concepts and pricing with target customers. An AI interviewer asks follow-up questions by text or voice, and results come back as reports and cross-tabs."
+source_url: "https://www.questionpunk.com/"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/questionpunk.com.ico"
+markdown: "## Pricing\n\nFreemium. The free plan includes unlimited surveys and responses, plus monthly AI credits. Voice interviews, premium AI models, AI persona tests and AI analysis use AI credits.\n\n## Links\n\n- Website: <https://www.questionpunk.com/>\n- Pricing: <https://www.questionpunk.com/pricing>\n"
+updated_at: "2026-12-23 21:01"
