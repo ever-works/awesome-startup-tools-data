@@ -1,0 +1,9 @@
+name: "LinkedCamp"
+description: "LinkedIn and email outreach platform with campaign sequences, a unified inbox and lead management."
+source_url: "https://www.linkedcamp.com"
+category: "Sales & CRM"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/linkedcamp.com.ico"
+markdown: "## Pricing\n\nPaid. Plans start at $79 a month. There is no free plan.\n\n## Good to know\n\nLinkedCamp is not affiliated with LinkedIn. MCP and API access need the Pro or Agency plan.\n\n## Links\n\n- Website: <https://www.linkedcamp.com>\n- Pricing: <https://www.linkedcamp.com/pricing>\n- MCP server: <https://www.linkedcamp.com/mcp>\n- Docs: <https://docs.linkedcamp.com>\n"
+updated_at: "2026-12-26 08:00"
