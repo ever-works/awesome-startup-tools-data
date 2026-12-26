@@ -1,0 +1,10 @@
+name: "Am I the Answer"
+description: "AI visibility audit for local service businesses. Puts a business's customer questions to ChatGPT, Perplexity, Google AI Overviews and Claude and shows whether the business is named, which competitors are recommended instead, and what to fix."
+source_url: "https://amitheanswer.com"
+category: "Growth & Marketing"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/amitheanswer.com.ico"
+markdown: "## Details\n\nAm I the Answer is an AI visibility audit for local service businesses such as clinics, trades and restaurants. It puts a business's customer questions to ChatGPT, Perplexity, Google AI Overviews and Claude, captures every answer word for word, and shows whether the business is named, which competitors are recommended instead, what AI gets wrong, and what to fix first.\n\n- Engines: ChatGPT, Perplexity, Google AI Overviews, Claude\n- Pricing: free check (three buyer questions on two engines); paid one-time audits and optional monthly monitoring\n\n## Links\n\n- Website: <https://amitheanswer.com>\n- Pricing: <https://amitheanswer.com/pricing>\n"
+updated_at: "2026-12-24 17:55"
