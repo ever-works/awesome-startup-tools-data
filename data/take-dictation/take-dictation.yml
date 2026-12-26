@@ -1,0 +1,9 @@
+name: "Take Dictation"
+description: "Mac dictation app for writing email, notes and documents by voice in any app. English only; speech is processed on the Mac and never uploaded."
+source_url: "https://takedictation.com/"
+category: "Operations & Productivity"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/takedictation.com.ico"
+markdown: "## Details\n\nTake Dictation types what you say at the cursor while you hold a talk key. Transcription and cleanup run on the Mac, and there is no account.\n\n- Runs on: Apple silicon Macs with macOS 26 or later\n- Language: English\n\n## Pricing\n\nPaid, with a 14-day free trial that needs no card. The monthly plan is $9 for one Mac. A one-time licence for up to three Macs costs $29 until December 31, 2026, $39 from January 1 and $49 from February 1, 2027.\n\n## Links\n\n- Website: <https://takedictation.com/>\n- Pricing: <https://takedictation.com/pricing>\n"
+updated_at: "2026-12-26 08:08"
