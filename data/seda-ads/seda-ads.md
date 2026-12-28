@@ -1,6 +1,6 @@
 ## Overview
 
-Seda Ads is a self-serve pay-per-click ad network by UltraTechAI OÜ (Estonia). Advertisers top up a balance, filter by country (IP-based), device and hour, and pay only for counted clicks. Ads run on partner websites and Telegram channels. The network is new, so it does not promise click volumes.
+UltraTechAI Ad Network is a self-serve pay-per-click ad network by UltraTechAI OÜ (Estonia). Advertisers top up a balance, filter by country (IP-based), device and hour, and pay only for counted clicks. Ads run on partner websites and Telegram channels. The network is new, so it does not promise click volumes.
 
 ## Pricing
 
