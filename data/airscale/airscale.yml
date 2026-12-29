@@ -1,0 +1,10 @@
+name: "Airscale"
+description: "B2B prospecting and lead enrichment platform that builds targeted prospect lists, finds verified emails and phone numbers, and enriches leads using 50+ data providers and AI research tools. Includes an API and a remote MCP server with 45 tools."
+source_url: "https://airscale.io"
+category: "Sales & CRM"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/airscale.io.ico"
+markdown: "## Details\n\n- Runs on: Web app, REST API, remote MCP server\n- Maker: Airscale\n- Integrations: HubSpot, Attio and outreach tools such as Smartlead, lemlist and Instantly\n\n## Pricing\n\nPaid, with a 14-day free trial. Starter $49/mo, Pro $99/mo, Growth $189/mo, and Scale custom. The API and MCP server are included on every plan.\n\n## Links\n\n- Website: <https://airscale.io>\n- Pricing: <https://airscale.io/pricing>\n- MCP server docs: <https://docs.airscale.io/mcp/airscale-mcp-server>\n"
+updated_at: "2026-12-29 08:16"
