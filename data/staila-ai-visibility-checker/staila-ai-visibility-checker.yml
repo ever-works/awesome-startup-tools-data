@@ -1,0 +1,10 @@
+name: "Staila AI Visibility Checker"
+description: "Free check that asks ChatGPT, Gemini and Claude five buyer questions and shows whether they name a brand and who they name instead."
+source_url: "https://staila.app/ai-visibility-checker"
+category: "Growth & Marketing"
+tags:
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/staila.app.ico"
+markdown: "## Pricing\n\nFree. A work email is needed to run the check.\n\n## What it does\n\n- Reads your home page and writes five questions a buyer in your category would ask\n- Sends each question to ChatGPT, Gemini and Claude, 15 answers in total\n- Counts how many answers name your brand\n- Lists the brands named instead\n\nIt is a free tool from Staila, an AI SEO and GEO agency.\n\n## Links\n\n- Checker: <https://staila.app/ai-visibility-checker>\n"
+updated_at: "2026-12-31 08:00"
