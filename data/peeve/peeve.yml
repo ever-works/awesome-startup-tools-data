@@ -1,0 +1,10 @@
+name: "Peeve"
+description: "AI customer support agent for SaaS that replaces your help desk or syncs with Zendesk, with an 81-tool remote MCP server and REST API."
+source_url: "https://peeve.ai/"
+category: "Customer Support"
+tags:
+  - "ai-powered"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/peeve.ai.ico"
+markdown: "## Pricing\n\n14-day free trial. Paid plans start at $40/mo.\n\n## Links\n\n- Website: <https://peeve.ai/>\n- Docs: <https://docs.peeve.ai/mcp/overview>\n- MCP: <https://mcp.peeve.ai/mcp>\n"
+updated_at: "2027-01-01 05:05"
