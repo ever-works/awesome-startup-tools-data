@@ -1,0 +1,9 @@
+name: "Feedvote"
+description: "Feedback boards with voting, public roadmaps and changelogs, synced with Linear, Jira Cloud and GitHub Issues."
+source_url: "https://feedvote.app"
+category: "Idea Validation & Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/feedvote.app.ico"
+markdown: "## Pricing\n\nFreemium. One public board is free, with a \"Powered by Feedvote\" badge. Business is $49 a month or $499 a year for unlimited boards and teammates, with a 7-day trial.\n\n## Links\n\n- Website: <https://feedvote.app>\n- Pricing: <https://feedvote.app/pricing>\n"
+updated_at: "2027-01-02 09:30"
