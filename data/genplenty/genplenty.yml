@@ -1,0 +1,8 @@
+name: "GenPlenty"
+description: "Make a launch video from a product photo and compare credit estimates before rendering."
+source_url: "https://genplenty.com/"
+category: "Growth & Marketing"
+tags: ["ai-powered", "paid"]
+icon_url: "https://raw.githubusercontent.com/CreativeValue/genplenty-mcp/main/assets/genplenty.svg"
+markdown: "## Overview\n\nA small marketing team can upload a product photo as the opening frame for a launch clip. The motion prompt describes what the subject or camera should do, such as moving closer to the product while keeping the background still.\n\n## Budgeting a render\n\nChoose a video model and compare the displayed credit estimates at different resolutions before starting the job. The estimate depends on the selected settings.\n\n## Pricing\n\nPaid subscription with credits for generation. See [plans](https://genplenty.com/pricing).\n\n## Links\n\n- [GenPlenty](https://genplenty.com/)\n- [Image to video](https://genplenty.com/image-to-video)\n"
+updated_at: "2027-01-02 10:07"
